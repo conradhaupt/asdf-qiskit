@@ -63,7 +63,6 @@
 [project.entry-points]
   "asdf.extensions"        = {asdf-qiskit = 'asdf_qiskit.extension:get_extensions'}
   "asdf.resource_mappings" = {asdf-qiskit = 'asdf_qiskit.resources:get_resource_mappings'}
-  "pytest11"               = {pytest_asdf_fixtures = "pytest_asdf_fixtures"}
 
 [tool.pytest.ini_options]
   addopts                   = "-W error"
