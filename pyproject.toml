@@ -56,9 +56,9 @@
   tests = ["ddt==1.7.2", "pytest", "pytest-asdf-plugin", "pytest-cov", "ruff"]
 
 [project.urls]
-  Documentation = "https://github.com/conradhaupt/asdf_qiskit#readme"
-  Issues        = "https://github.com/conradhaupt/asdf_qiskit/issues"
-  Source        = "https://github.com/conradhaupt/asdf_qiskit/tree/main/asdf-qiskit"
+  Documentation = "https://github.com/conradhaupt/asdf-qiskit#readme"
+  Issues        = "https://github.com/conradhaupt/asdf-qiskit/issues"
+  Source        = "https://github.com/conradhaupt/asdf-qiskit/tree/main/asdf-qiskit"
 
 [project.entry-points]
   "asdf.extensions"        = {asdf-qiskit = 'asdf_qiskit.extension:get_extensions'}
