@@ -26,7 +26,7 @@ newer versions of Qiskit and Python.
 
 In the near future, we will publish `asdf-qiskit` to PyPI. Until then, if you
 would like to try `asdf-qiskit` you can run the command, below, and then use
-ASDF as normal. **Note that the current version is 0.1.0.**
+ASDF as normal. **Note that the current version is 0.1.1.**
 
 ```bash
 pip install "git+ssh://git@github.com/conradhaupt/asdf-qiskit.git@main"
