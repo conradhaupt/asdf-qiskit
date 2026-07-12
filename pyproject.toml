@@ -52,7 +52,6 @@
     "sphinx_design",
   ]
   docs = ["furo", "sphinx", "sphinx_design"]
-  runtime = ["qiskit-ibm-runtime>=0.31.0"]
   tests = ["ddt==1.7.2", "pytest", "pytest-asdf-plugin", "pytest-cov", "ruff"]
 
 [project.urls]

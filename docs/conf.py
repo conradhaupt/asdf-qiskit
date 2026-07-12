@@ -97,10 +97,6 @@ autosummary_generate_overwrite = True
 # Intersphinx Configuration
 intersphinx_mapping = {
     "qiskit": ("https://docs.quantum.ibm.com/api/qiskit", None),
-    "qiskit-ibm-runtime": (
-        "https://docs.quantum.ibm.com/api/qiskit-ibm-runtime/",
-        None,
-    ),
     "python": ("https://docs.python.org/3/", None),
     "numpy": ("https://numpy.org/doc/stable/", None),
     "matplotlib": ("https://matplotlib.org/stable/", None),
