@@ -29,7 +29,10 @@ Core Converters
 ***************
 
 These converters provide support for generic types that are not necessarily
-quantum related.
+quantum related. Note that :class:`UUIDConverter` is only registered as part of
+ASDF Qiskit if Exprés is not installed. UUID support was moved to Exprés in
+version ``0.2.0``, but legacy support is maintained in ASDF Qiskit in case
+Exprés is not installed.
 
 .. autosummary::
     :toctree:

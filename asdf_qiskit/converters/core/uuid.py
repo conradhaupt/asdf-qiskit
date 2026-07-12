@@ -21,7 +21,14 @@ from asdf.extension import Converter
 
 
 class UUIDConverter(Converter):
-    """Converter for :class:`~uuid.UUID` instances.
+    """Legacy converter for :class:`~uuid.UUID` instances.
+
+    .. note::
+
+        This converter is kept for legacy support of :class:`UUID` instances.
+        The converter was moved to Exprés in version ``0.2.0`` as they are not
+        part of Qiskit. If Exprés is not installed, this converter is used
+        instead.
 
     Though UUIDs come in multiple formats, such as :meth:`uuid.uuid4`, they are
     all stored as a sequence of bits in :class:`UUID` instances.

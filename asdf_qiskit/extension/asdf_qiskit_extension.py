@@ -32,6 +32,14 @@ from asdf_qiskit.converters.qiskit.quantum_info.sparsepauliop import (
     SparsePauliOpConverter,
 )
 
+# Try import Exprés to see if we need to include the UUID Converter.
+try:
+    import expres
+
+    EXPRES_IS_INSTALLED = True
+except ImportError:
+    EXPRES_IS_INSTALLED = False
+
 
 class ASDFQiskitExtension(ManifestExtension):
     @property
@@ -44,7 +52,6 @@ def get_extensions() -> list["asdf.extension._extension.Extension"]:
         ASDFQiskitExtension.from_uri(
             "asdf://qiskit.org/asdf/manifests/asdf-qiskit-0.0.0",
             converters=[
-                UUIDConverter(),
                 QuantumCircuitConverter(),
                 DataBinConverter(),
                 BitArrayConverter(),
@@ -53,6 +60,7 @@ def get_extensions() -> list["asdf.extension._extension.Extension"]:
                 PrimitiveResultConverter(),
                 SparsePauliOpConverter(),
                 PauliListConverter(),
-            ],
+            ]
+            + ([UUIDConverter()] if not EXPRES_IS_INSTALLED else []),
         )
     ]
